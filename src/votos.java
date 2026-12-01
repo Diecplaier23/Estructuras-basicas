@@ -32,8 +32,7 @@ public class votos {
             }
         }
 
-        ArrayList<Map.Entry<String, Integer>> resultados =
-                new ArrayList<>(contador.entrySet());
+        ArrayList<Map.Entry<String, Integer>> resultados = new ArrayList<>(contador.entrySet());
 
         resultados.sort((a, b) -> b.getValue().compareTo(a.getValue()));
         System.out.println("\n" + C + "RESULTADOS DE LAS VOTACIONES" + RS);
