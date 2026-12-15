@@ -18,10 +18,8 @@ public class Pendientes {
         for (int pendiente : pendientes) {
             cantidades.put(pendiente, cantidades.getOrDefault(pendiente, 0) + 1);
         }
-
         return contarParejas(cantidades);
     }
-
     public static void main(String[] args) throws IOException {
         FastInput input = new FastInput();
         StringBuilder salida = new StringBuilder();
@@ -32,12 +30,10 @@ public class Pendientes {
                 int pendiente = input.nextInt();
                 frecuencias.put(pendiente, frecuencias.getOrDefault(pendiente, 0) + 1);
             }
-
             salida.append(contarParejas(frecuencias)).append('\n');
         }
         System.out.print(salida);
     }
-
     private static int contarParejas(Map<Integer, Integer> frecuencias) {
         int parejas = 0;
         for (int frecuencia : frecuencias.values()) {
@@ -45,10 +41,8 @@ public class Pendientes {
         }
         return parejas;
     }
-
     private static class FastInput {
         private final BufferedInputStream input = new BufferedInputStream(System.in);
-
         private int nextInt() throws IOException {
             int character;
             do {
@@ -58,7 +52,6 @@ public class Pendientes {
             if (character == -1) {
                 return -1;
             }
-
             int number = 0;
             while (character > ' ') {
                 number = number * 10 + character - '0';
